@@ -1,0 +1,8 @@
+HTTP/2 403 
+date: Tue, 02 Sep 2025 01:32:49 GMT
+content-type: application/json
+content-length: 177
+x-request-id: 18f59b01769e30b98c798d4fe269795d
+strict-transport-security: max-age=15724800; includeSubDomains
+
+{"status":"NOT_AUTHORIZED","request_id":"18f59b01769e30b98c798d4fe269795d","message":"You are not entitled to this data. Please upgrade your plan at https://polygon.io/pricing"}

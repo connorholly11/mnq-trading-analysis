@@ -1,0 +1,68 @@
+AGGS_URL: https://api.polygon.io/v2/aggs/ticker/C:MNQ/range/1/min/2025-08-01/2025-08-02?adjusted=true&limit=50000&sort=asc&apiKey=***REDACTED***
+
+== aggs sample ==
+{"status":"ERROR","request_id":"442f40fa88fc59a7c54369acbf0bedaa","error":"Invalid time span. The only supported resolutions are minute|hour|day|week|month|quarter|year"}
+== trades head ==
+HTTP/2 403 
+date: Tue, 02 Sep 2025 01:32:49 GMT
+content-type: application/json
+content-length: 177
+x-request-id: 4c9f4af09f4545b25d3851c400df636e
+strict-transport-security: max-age=15724800; includeSubDomains
+
+{"status":"NOT_AUTHORIZED","request_id":"4c9f4af09f4545b25d3851c400df636e","message":"You are not entitled to this data. Please upgrade your plan at https://polygon.io/pricing"}
+== quotes head ==
+HTTP/2 403 
+date: Tue, 02 Sep 2025 01:32:49 GMT
+content-type: application/json
+content-length: 177
+x-request-id: 18f59b01769e30b98c798d4fe269795d
+strict-transport-security: max-age=15724800; includeSubDomains
+
+{"status":"NOT_AUTHORIZED","request_id":"18f59b01769e30b98c798d4fe269795d","message":"You are not entitled to this data. Please upgrade your plan at https://polygon.io/pricing"}
+== exchanges futures ==
+{"results":[],"status":"OK","request_id":"35cf78af8f2edc0a6d52520203572019"}
+== tickers futures search MNQ ==
+{"results":[],"status":"OK","request_id":"e4083a9add8a2f06accf5d43aec00ec7"}
+== contracts variant1 head ==
+HTTP/2 404 
+date: Tue, 02 Sep 2025 01:32:50 GMT
+content-type: text/plain
+content-length: 18
+x-request-id: f284cfea320976dc5adc1caf3dd65335
+strict-transport-security: max-age=15724800; includeSubDomains
+
+404 page not found
+== contracts variant2 head ==
+HTTP/2 404 
+date: Tue, 02 Sep 2025 01:32:50 GMT
+content-type: text/plain
+content-length: 18
+x-request-id: 00bb07f1c29389ea8896d71a3a05ee6b
+strict-transport-security: max-age=15724800; includeSubDomains
+
+404 page not found
+== aggs fixed sample ==
+{"ticker":"C:MNQ","queryCount":0,"resultsCount":0,"adjusted":true,"status":"OK","request_id":"10fc1b2cc8a824a800f5d443e7ad0b48"}
+== markets futures ==
+404 page not found
+== conditions futures ==
+{"results":[],"status":"OK","request_id":"ea951624a0bca3f0aff0154ca984d0a5"}
+== summaries head ==
+HTTP/2 404 
+date: Tue, 02 Sep 2025 01:33:07 GMT
+content-type: text/plain
+content-length: 18
+x-request-id: 1f27812a570cab5683a33d22d5c26161
+strict-transport-security: max-age=15724800; includeSubDomains
+
+404 page not found\n== tickers?search=MNQ ==
+{"results":[{"ticker":"I:DJTMNQU","name":"Dow Jones U.S. Thematic Market Neutral Quality Index","market":"indices","locale":"us","active":true,"source_feed":"CMEMarketDataPlatformDowJones"},{"ticker":"I:DJTMNQUT","name":"Dow Jones U.S. Thematic Market Neutral Quality Total Return Index","market":"indices","locale":"us","active":true,"source_feed":"CMEMarketDataPlatformDowJones"},{"ticker":"MNQFF","name":"MANULIFE FINCL PFD A 2","market":"otc","locale":"us","primary_exchange":"OTC Link","type":"PFD","active":true,"currency_name":"USD","last_updated_utc":"2025-07-01T06:59:20.992Z"}],"status":"OK","request_id":"bfad29fdd8d8baf539c31a7a4ca0123e","count":3}\n== tickers?search=NQ&market=futures ==
+{"results":[],"status":"OK","request_id":"3262daf7db4100716bcfe20ff1ab07a2"}\n== tickers?search=ES&market=futures ==
+{"results":[],"status":"OK","request_id":"20ca737337658fa26b9f1e66033e1b12"}\n== tickers?search=Micro%20E-mini&market=futures ==
+{"results":[],"status":"OK","request_id":"337f38cd958d156db35f1568aba680b4"}\n== tickers?search=Nasdaq&market=futures ==
+{"results":[],"status":"OK","request_id":"5fc553ad7ca8d9d43515adf9a922e4f6"}\n== tickers?market=futures&type=FUT ==
+{"results":[],"status":"OK","request_id":"aab66c32ed21f5ec65d42dd67d2ca7f6"}\n== aggs 1m C:ES ==
+\n== aggs 1m C:NQ ==
+\n== aggs 1m C:MNQ ==
+{"ticker":"C:MNQ","queryCount":0,"resultsCount":0,"adjusted":true,"status":"OK","request_id":"f315ff7f7d4a1c0e1a0614907445bc43"}

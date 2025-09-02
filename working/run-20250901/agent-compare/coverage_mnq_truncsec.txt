@@ -1,0 +1,4 @@
+mnq_positions_rows_sec: 117905
+mnq_transformed_cycles_sec: 51277
+mnq_matches_truncsec: 49558
+mnq_unmatched_truncsec: 1719

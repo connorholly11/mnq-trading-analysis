@@ -1,0 +1,13 @@
+rule,split,n,avg_ticks,median_ticks,winrate_pct,t_stat
+DeepDD_Fade,ALL,3067,14.728,9.0,68.57,15.733
+DeepDD_Fade,TRAIN,1712,15.732,8.0,65.6,10.872
+DeepDD_Fade,VAL,562,11.283,5.0,65.84,7.382
+DeepDD_Fade,TEST,793,15.001,15.0,76.92,10.185
+SizeEscalation_Fade,ALL,7236,4.355,9.0,59.31,5.35
+SizeEscalation_Fade,TRAIN,3915,3.924,7.0,56.27,3.3
+SizeEscalation_Fade,VAL,1560,3.08,6.5,57.18,1.797
+SizeEscalation_Fade,TEST,1761,6.443,13.0,67.97,4.68
+Overtrading_Fade,ALL,60760,1.539,1.0,50.07,6.186
+Overtrading_Fade,TRAIN,33035,2.044,-1.0,46.98,5.196
+Overtrading_Fade,VAL,13884,1.697,2.0,53.49,4.558
+Overtrading_Fade,TEST,13841,0.174,4.0,54.02,0.419

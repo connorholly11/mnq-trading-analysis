@@ -1,0 +1,23 @@
+positions_rows_window_excl: 90129
+transformed_cycles_window_excl: 51277
+matched_cycles_excl: 49558
+coverage_ratio_matched/positions: 0.5499
+positions_entry_days_included: 147
+transformed_start_days_included: 132
+missing_days_in_transformed_after_excl_count: 15
+2025-02-03
+2025-02-04
+2025-02-05
+2025-02-06
+2025-02-07
+2025-02-10
+2025-02-11
+2025-02-12
+2025-02-13
+2025-02-14
+2025-02-17
+2025-02-18
+2025-02-19
+2025-02-20
+2025-02-21
+positions_rows_on_excluded_days: 5913

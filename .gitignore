@@ -1,0 +1,56 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Large data files (keep CSVs tracked for this analysis repo)
+# *.csv  # Commented out - we want to track CSV files
+
+# Sensitive information
+credentials/
+secrets/
+config/local/
+
+# Cache
+.cache/
+cache/
+
+# Output directories that might be regenerated
+# working/run-*/  # Keep for reproducibility
+
+# Documentation build
+docs/_build/

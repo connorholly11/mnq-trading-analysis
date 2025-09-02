@@ -1,0 +1,4 @@
+rule,R1_reduce_1416_adds3_size3,R2_reduce_1416_adds3_size2,R3_reduce_1416_adds2_size3
+R1_reduce_1416_adds3_size3,1.0,1.0,1.0
+R2_reduce_1416_adds3_size2,1.0,1.0,0.983
+R3_reduce_1416_adds2_size3,1.0,0.983,1.0
